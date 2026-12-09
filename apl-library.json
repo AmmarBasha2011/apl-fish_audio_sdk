@@ -1,20 +1,20 @@
 {
-  "name": "fish_audio_sdk",
-  "package": "fish-audio-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة fish_audio_sdk — مكتبة fish_audio_sdk للغة APL للغة APL",
-  "description": "مكتبة fish_audio_sdk للغة APL. كلمات عربية للغة APL تلف حزمة fish_audio_sdk.",
-  "entry": "fish_audio_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fish-audio-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fish_audio_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fish_audio_sdk"
+ "name": "fish_audio_sdk",
+ "package": "fish-audio-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة fish_audio_sdk للغة APL",
+ "description": "مكتبة fish_audio_sdk للغة APL. كلمات عربية للغة APL تلف حزمة fish_audio_sdk.",
+ "entry": "fish_audio_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fish-audio-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fish_audio_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fish_audio_sdk"
 }
